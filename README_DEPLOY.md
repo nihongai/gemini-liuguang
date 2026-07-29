@@ -14,4 +14,4 @@ Gemini / Gemma 怎么用 / 国内用 Gemini / Gemma / Gemini / Gemma 网页版 /
 
 模板：`site_v1.html.j2`
 CTA：`https://liuguang.ai?utm_source=satellite-gemini&utm_medium=referral&utm_campaign=gemini`
-最后更新：2026年07月28日
+最后更新：2026年07月29日
